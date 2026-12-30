@@ -190,7 +190,7 @@ Além de reproduzir integralmente o fluxo das aulas (`read_csv` direto pela URL,
 
 ### Localmente
 ```bash
-git clone <url-do-seu-repositorio>
+git clone https://github.com/manuellathomazini/deteccao-fraude-cartao-credito
 cd deteccao-fraude-cartao-credito
 pip install -r requirements.txt
 jupyter notebook deteccao_fraude_cartao_credito.ipynb
