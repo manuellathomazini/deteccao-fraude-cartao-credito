@@ -1,0 +1,21 @@
+# Dataset (excede o limite de 100 MB do GitHub — carregado direto pela URL no notebook)
+*.csv
+data/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# IDEs / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
